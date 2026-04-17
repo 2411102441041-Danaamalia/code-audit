@@ -1,12 +1,23 @@
-a=100
-b=0.1
+def hitung_total(harga, diskon):
+    return harga * diskon
 
-def f(x,y):
-    z=x*y
-    print("total:",z)
-    if z>50:
-        print("besar")
+
+def cek_kategori(total):
+    if total > 50:
+        return "besar"
     else:
-        print("kecil")
+        return "kecil"
 
-f(a,b)
+
+def tampilkan_hasil(total, kategori):
+    print("Total:", total)
+    print("Kategori:", kategori)
+
+
+harga_barang = 100
+diskon_barang = 0.1
+
+total_harga = hitung_total(harga_barang, diskon_barang)
+kategori_total = cek_kategori(total_harga)
+
+tampilkan_hasil(total_harga, kategori_total)
